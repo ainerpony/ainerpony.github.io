@@ -9,6 +9,7 @@
 
   <script>
     window.addEventListener('load', () => {
+      document.body.classList.add('loaded');
       document.querySelectorAll('.card', '.hover-underline').forEach(card => {
         card.style.setProperty('--anim-state', 'running');
       });
