@@ -21,18 +21,23 @@
     <canvas id="snow-canvas-far" class = "snow-canvas" aria-hidden="true"></canvas>
     <script src="./snow.js"></script>
     <script>
-      initSnow('snow-canvas',
-        densityDivisor=28000*4,
-        minCount = 15*0.5,
-        maxCount = 80*0.5,
-      )
-      initSnow('snow-canvas-far',
-        minSpeed = 18*0.6,
-        maxSpeed = 48*0.6,
-        densityDivisor=28000*4,
-        minCount = 15*0.5,
-        maxCount = 80*0.5,
-      )
+      window.addEventListener('load', () => {
+        initSnow('snow-canvas-font',
+          densityDivisor=28000*4,
+          minCount = 15*0.5,
+          maxCount = 80*0.5,
+        );
+        initSnow('snow-canvas-far',
+          minSpeed = 18*0.6,
+          maxSpeed = 48*0.6,
+          densityDivisor=28000*4,
+          minCount = 15*0.5,
+          maxCount = 80*0.5,
+        );
+        document.querySelectorAll('.snow-canvas').forEach(canvas => {
+          canvas.classList.add('loaded');
+        });
+      });
     </script>
 
     <div class="bg-orbs">
