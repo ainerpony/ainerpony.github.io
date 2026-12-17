@@ -171,7 +171,7 @@ body.loaded {
         transparent 70%
     );
     pointer-events: none;
-    filter: brightness(1.5);
+    filter: brightness(1.5) blur(60px);
 
     offset-path: ellipse(52% 50% at center);
     animation: moveAround 48s linear infinite;
