@@ -57,6 +57,8 @@ body {
         ),
         linear-gradient(180deg, #090910 0%, #0a0a12 100%),
         #0a0a12;
+    position: relative;
+    z-index: 0;
     font-family: Jost;
     display: flex;
     justify-content: center;
@@ -64,6 +66,23 @@ body {
     height: 100vh;
     margin: 0;
     font-weight: 500;
+}
+
+#snow-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 30;
+}
+#snow-canvas-far {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 10;
 }
 
 .bg-orbs {
@@ -99,12 +118,13 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 22px;
     position: relative;
+    z-index: 20;
     overflow: hidden;
     box-shadow:
         0 10px 40px rgba(0, 0, 0, 0.25),
         inset 0 1px 0 rgba(255, 255, 255, 0.08);
-    backdrop-filter: blur(22px);
-    -webkit-backdrop-filter: blur(22px);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
     animation: fadeUp 0.9s ease both;
     animation-play-state: var(--anim-state, paused);
 }
