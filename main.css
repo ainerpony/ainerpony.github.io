@@ -167,7 +167,7 @@ body.loaded {
     border-radius: 50%;
     background: radial-gradient(
         circle,
-        rgba(38, 182, 175, 0.14) 0%,
+        rgba(38, 182, 175, 0.2) 0%,
         transparent 70%
     );
     pointer-events: none;
