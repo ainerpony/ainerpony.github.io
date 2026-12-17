@@ -17,12 +17,12 @@
   </script>
 
   <body>
-    <canvas id="snow-canvas-font" class = "snow-canvas" aria-hidden="true"></canvas>
+    <canvas id="snow-canvas-front" class = "snow-canvas" aria-hidden="true"></canvas>
     <canvas id="snow-canvas-far" class = "snow-canvas" aria-hidden="true"></canvas>
     <script src="./snow.js"></script>
     <script>
       window.addEventListener('load', () => {
-        initSnow('snow-canvas-font',
+        initSnow('snow-canvas-front',
           densityDivisor=28000*4,
           minCount = 15*0.5,
           maxCount = 80*0.5,

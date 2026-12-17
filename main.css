@@ -87,7 +87,7 @@ body.loaded {
 .snow-canvas.loaded {
     opacity: 1;
 }
-#snow-canvas-font {
+#snow-canvas-front {
     z-index: 30;
 }
 #snow-canvas-far {
